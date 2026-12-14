@@ -1,0 +1,11 @@
+google-genai
+faster-whisper
+edge-tts
+sounddevice
+pygame
+numpy
+pyautogui
+pyperclip
+pillow
+psutil
+python-dotenv
